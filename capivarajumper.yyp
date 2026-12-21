@@ -95,6 +95,7 @@
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
     {"id":{"name":"jogar","path":"objects/jogar/jogar.yy",},},
+    {"id":{"name":"loja","path":"objects/loja/loja.yy",},},
     {"id":{"name":"obj_acai","path":"objects/obj_acai/obj_acai.yy",},},
     {"id":{"name":"placa_texto","path":"objects/placa_texto/placa_texto.yy",},},
     {"id":{"name":"plat1","path":"objects/plat1/plat1.yy",},},
@@ -102,9 +103,15 @@
     {"id":{"name":"plat3","path":"objects/plat3/plat3.yy",},},
     {"id":{"name":"plataforma","path":"objects/plataforma/plataforma.yy",},},
     {"id":{"name":"player","path":"objects/player/player.yy",},},
+    {"id":{"name":"record","path":"objects/record/record.yy",},},
+    {"id":{"name":"skin","path":"objects/skin/skin.yy",},},
     {"id":{"name":"vfx_poeira","path":"objects/vfx_poeira/vfx_poeira.yy",},},
+    {"id":{"name":"voltar","path":"objects/voltar/voltar.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
+    {"id":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"id":{"name":"rm_record","path":"rooms/rm_record/rm_record.yy",},},
+    {"id":{"name":"rm_skin","path":"rooms/rm_skin/rm_skin.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
     {"id":{"name":"bip_bop","path":"sounds/bip_bop/bip_bop.yy",},},
     {"id":{"name":"bip","path":"sounds/bip/bip.yy",},},
@@ -147,6 +154,9 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
+    {"roomId":{"name":"rm_record","path":"rooms/rm_record/rm_record.yy",},},
+    {"roomId":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
+    {"roomId":{"name":"rm_skin","path":"rooms/rm_skin/rm_skin.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
