@@ -6,6 +6,7 @@ if (pontos < global.max_pontos)
 	var _pitch = random_range (1.9, 2);
 	if (!audio_is_playing(bip)) audio_play_sound(bip, 0, 0, , , _pitch);
 }
+draw_set_font(Font1);
 draw_set_halign(1);
 draw_set_valign(1);
 draw_set_colour(c_black);

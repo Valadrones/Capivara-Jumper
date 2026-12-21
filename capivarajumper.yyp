@@ -93,6 +93,8 @@
   },
   "name":"capivarajumper",
   "resources":[
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"jogar","path":"objects/jogar/jogar.yy",},},
     {"id":{"name":"obj_acai","path":"objects/obj_acai/obj_acai.yy",},},
     {"id":{"name":"placa_texto","path":"objects/placa_texto/placa_texto.yy",},},
     {"id":{"name":"plat1","path":"objects/plat1/plat1.yy",},},
@@ -101,7 +103,8 @@
     {"id":{"name":"plataforma","path":"objects/plataforma/plataforma.yy",},},
     {"id":{"name":"player","path":"objects/player/player.yy",},},
     {"id":{"name":"vfx_poeira","path":"objects/vfx_poeira/vfx_poeira.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
+    {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
     {"id":{"name":"bip_bop","path":"sounds/bip_bop/bip_bop.yy",},},
     {"id":{"name":"bip","path":"sounds/bip/bip.yy",},},
@@ -142,7 +145,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
