@@ -1,7 +1,27 @@
 
 	if (Bloqueado == true)
 	{
-		if (global.acai >= Valor)
+		if (Sprite == gato)
+		{
+			if (global.sache >= Valor)
+			{
+				Bloqueado = false;
+				global.itens[indice] = false;
+				global.sache = global.sache - Valor;
+				//global.sprite = Sprite;	
+			}
+		}
+		else if (Sprite == juma)
+		{
+			if (global.sache >= Valor)
+			{
+				Bloqueado = false;
+				global.itens[indice] = false;
+				global.sache = global.sache - Valor;
+				//global.sprite = Sprite;	
+			}
+		}
+		else if(global.acai >= Valor)
 		{
 			Bloqueado = false;
 			global.itens[indice] = false;

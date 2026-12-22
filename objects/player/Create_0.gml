@@ -15,8 +15,23 @@ cam_y = y;
 cam_x = 0;
 
 
+
 if(sprite_index == dengo)
 {
+	hspd = 3;
+	image_xscale = 0.030;
+	image_yscale = 0.030;
+}
+else if(sprite_index == gato)
+{
+	hspd = 5;
+	global.vel = 12;
+	image_xscale = 0.030;
+	image_yscale = 0.030;
+}
+else if(sprite_index == juma)
+{
+	global.vel = 30;
 	image_xscale = 0.030;
 	image_yscale = 0.030;
 }
