@@ -94,6 +94,9 @@
   "name":"capivarajumper",
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"Font2","path":"fonts/Font2/Font2.yy",},},
+    {"id":{"name":"c_loja","path":"objects/c_loja/c_loja.yy",},},
+    {"id":{"name":"Item","path":"objects/Item/Item.yy",},},
     {"id":{"name":"jogar","path":"objects/jogar/jogar.yy",},},
     {"id":{"name":"loja","path":"objects/loja/loja.yy",},},
     {"id":{"name":"obj_acai","path":"objects/obj_acai/obj_acai.yy",},},
