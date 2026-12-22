@@ -13,3 +13,15 @@ poeira = vfx_capi;
 
 cam_y = y;
 cam_x = 0;
+
+
+if(sprite_index == dengo)
+{
+	image_xscale = 0.030;
+	image_yscale = 0.030;
+}
+else
+{
+	image_xscale = 1;
+	image_yscale = 1;
+}
